@@ -16,14 +16,14 @@
 | Section | What it shows |
 |---|---|
 | Banner | Headline, call to action and hero image |
-| Classes and class details | Every class with schedule and a page of its own |
+| Classes and class details | Strength, Burn Out and Boot Camp, each with its own page |
 | Moves and lifestyle | Training styles and healthy-living tips |
-| Video | Promo video block |
+| About (video) | Gym story with a video block |
 | Instructors | Trainer cards |
 | Gallery | Photos from the gym |
 | Feedback | Member reviews |
 | FAQs | Common questions in an accordion |
-| Download and contact | App download banner and a contact form |
+| Join and contact | “Start your fitness journey” banner and a contact form |
 
 Built from small reusable sections in `client/src/components`, with shared content kept in `client/src/data`, and fully responsive with Tailwind CSS.
 
